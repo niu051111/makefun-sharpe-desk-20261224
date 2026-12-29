@@ -1,6 +1,1 @@
-{
-  "campaign": "sharpe-climb",
-  "round": "desk-sharpe-climb-20261224",
-  "repo": "https://github.com/makedotfun/sharpe-climb",
-  "bounty": "https://make.fun/bounty/desk-sharpe-climb-20261224"
-}
+{  "schema": "makefun/desk-entry/v1",  "campaign": "sharpe-climb"}
